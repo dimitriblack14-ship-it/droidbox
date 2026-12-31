@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">DroidBox</string>
+    <string name="nav_emulator">Emulador</string>
+    <string name="nav_devices">Dispositivos</string>
+    <string name="nav_tools">Ferramentas</string>
+    <string name="cd_back">Voltar</string>
+    <string name="cd_home">Início</string>
+    <string name="cd_recents">Recentes</string>
+    <string name="cd_power">Ligar ou desligar dispositivo virtual</string>
+    <string name="cd_reboot">Reiniciar dispositivo virtual</string>
+    <string name="cd_rotate">Rotacionar tela</string>
+    <string name="cd_volume_up">Aumentar volume</string>
+    <string name="cd_volume_down">Diminuir volume</string>
+    <string name="cd_screenshot">Capturar tela</string>
+    <string name="cd_snapshot">Salvar snapshot</string>
+    <string name="cd_add_device">Criar novo dispositivo virtual</string>
+    <string name="cd_close">Fechar</string>
+    <string name="sandbox_notice">Ambiente virtual simulado localmente (sem execução dinâmica de APK).</string>
+</resources>

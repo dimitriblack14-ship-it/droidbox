@@ -1,0 +1,6 @@
+{
+  "name": "DroidBox",
+  "description": "Emulador e laboratório virtual de Android no Android com dispositivos configuráveis, shell ADB, apps integrados, controles de hardware, Logcat e inspetor de APK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
